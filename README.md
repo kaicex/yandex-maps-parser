@@ -6,6 +6,12 @@
 
 <p align="center"><a href="https://chromewebstore.google.com/detail/ojfnihcbiegebhomipghbnlaapknoamp?utm_source=github&utm_medium=referral&utm_campaign=yandex-maps-parser"><b>Установить в Chrome</b></a>　·　<a href="https://youtu.be/K574srbyfZk">Смотреть видео</a>　·　<a href="https://yandex-maps.tentek.pro?utm_source=github&utm_medium=referral&utm_campaign=yandex-maps-parser">Сайт</a>　·　<a href="#translation">English</a></p>
 
+## MCP для Яндекс Карт · Claude и Codex
+
+[Tentek Maps](https://github.com/kaicex/tentek-maps) позволяет запросить список компаний в чате и сохранить его в Excel или CSV. Нужна версия парсера 1.2 или новее с кнопкой «Claude и Codex».
+
+[Как подключить Yandex Maps MCP](https://yandex-maps.tentek.pro/mcp?utm_source=github&utm_medium=referral&utm_campaign=tentek_maps)
+
 ## Как выгрузить контакты
 
 1. Откройте [Яндекс Карты](https://yandex.ru/maps/) и найдите, например, «кофейни в Самаре».
@@ -25,6 +31,8 @@
 <a id="translation"></a>
 
 ## English
+
+[Yandex Maps MCP server for Claude and Codex](https://yandex-maps.tentek.pro/mcp?utm_source=github&utm_medium=referral&utm_campaign=tentek_maps) · Beta, requires extension 1.2+.
 
 **Yandex Maps Parser for Chrome** exports business listings to XLSX or CSV. Search by city and category, select **Собрать контакты**, then review the addresses before exporting. The free tier allows three exports a day with up to 20 rows each.
 
